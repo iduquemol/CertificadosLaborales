@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react'
+import { Link } from 'react-router-dom'
 
 import logo from '@/assets/inter-rapidisimo.png'
 import { Button } from '@/components/ui/button'
@@ -80,7 +81,12 @@ export function LoginForm() {
           </CardContent>
 
           <CardFooter className="flex-col justify-center gap-2 text-center">
-            <Button type="submit" variant="outline" className="min-w-[70px]">Validar</Button>
+            <div className="flex flex-wrap justify-center gap-2">
+              <Button type="submit" variant="outline" className="min-w-[70px]">Validar</Button>
+              <Button variant="outline" nativeButton={false} render={<Link to="/generar-certificados" />}>
+                Next screen
+              </Button>
+            </div>
             <p role="status" className="text-muted-foreground empty:hidden">{status}</p>
           </CardFooter>
         </Card>
