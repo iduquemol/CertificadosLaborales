@@ -55,7 +55,7 @@ function PeriodSelect({ id, label, options, value, onChange, className, invalid 
   )
 }
 
-export function GenerarCertificados() {
+export default function GenerarCertificadosMaster() {
   const [certificateType, setCertificateType] = useState('fuente')
   const [year, setYear] = useState(years[0])
   const [from, setFrom] = useState(months[0])
